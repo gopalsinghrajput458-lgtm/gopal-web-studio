@@ -121,3 +121,19 @@ footer {
         margin: 10px;
     }
 }
+.whatsapp-button {
+    background-color: #25D366;
+    color: white;
+    padding: 14px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    display: inline-block;
+    font-weight: bold;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.whatsapp-button:hover {
+    background-color: #128C7E;
+    transform: scale(1.05);
+}
